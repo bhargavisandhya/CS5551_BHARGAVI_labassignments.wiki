@@ -5,4 +5,5 @@ Welcome to the CS5551_BHARGAVI_labassignments wiki!
 
         finally,opened the github.com and created a new repository and all the screenshots in the documentation are committed using Git desktop and stored in the Github directly.
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/documentation/hospital%20management/hospital%20management%20system.png?raw=true)
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/documentation/screen%20shots/image3.JPG?raw=true)
 
