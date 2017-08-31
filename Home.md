@@ -9,4 +9,4 @@ Welcome to the CS5551_BHARGAVI_labassignments wiki!
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/documentation/screen%20shots/image2.JPG?raw=true)
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/documentation/screen%20shots/image4.JPG?raw=true)
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/documentation/screen%20shots/image5.JPG?raw=true)
-
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/documentation/screen%20shots/image6.JPG?raw=true)
