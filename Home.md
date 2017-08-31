@@ -4,3 +4,4 @@ Welcome to the CS5551_BHARGAVI_labassignments wiki!
         I have logged into the zenhub tool using github.then created 5 issues with their respective labels and task names.secondly, opened those issues and added milestones to the respective issues, following ,issues are closed.the on opening burndown chart assigning closing and opening date a chart is being created.screen shots being taken and stored in the file name named screen shots.
 
         finally,opened the github.com and created a new repository and all the screenshots in the documentation are committed using Git desktop and stored in the Github directly.
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/documentation/hospital%20management/hospital%20management%20system.png?raw=true)
