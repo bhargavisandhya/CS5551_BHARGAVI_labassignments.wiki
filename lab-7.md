@@ -1,1 +1,77 @@
-lab-7
+# GIVEN QUESTION
+
+Extend your application created in Lab tutorial 6 with the following: oUse at least one cordova plugin related to your project oUse Yslow to analyse the performance of all your htmlsoDeploy your application to your android device.
+
+
+# WEB PAGE OF FIRE BASE LOGIN
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/home%20page.PNG?raw=true)
+
+
+# AFTER ENTERING THE DETAILS
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/login%20details.PNG?raw=true)
+
+
+# INDEX PAGE
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/index.PNG?raw=true)
+
+# BARCODE SCAN 
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/barcode%20scanning.PNG?raw=true)
+
+
+# TEXT TO SPEECH 
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/text%20to%20speech.PNG?raw=true)
+
+
+# ANDROID FIREBASE LOGIN
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/android%20login.PNG?raw=true)
+
+# ANDROID REGISTRATION PAGE
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/android%20registration.PNG?raw=true)
+
+# ANDROID INDEX
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/text%20to%20speech,scanner%20barcode%20android.PNG?raw=true)
+
+
+# ANDROID BARCODE SCANNER
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/barcode%20scanning%20android.PNG?raw=true)
+
+# ANDROID BARCODE SCAN RESULTS
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/barcode%20scan%20result%20android.PNG?raw=true)
+
+
+# YSLOW
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/starting%20of%20yslow.PNG?raw=true)
+
+# YSLOW GRADE
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/yslow%20analysing.PNG?raw=true)
+
+# DETAILES
+
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/grade.PNG?raw=true)
+
+
+# STATISTICAL RESULTS OF YSLOW
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/statistical%20results.PNG?raw=true)
+
+# COMPONENTS OF THE CODE
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/yslow%20components.PNG?raw=true)
+
+
+
+
+
