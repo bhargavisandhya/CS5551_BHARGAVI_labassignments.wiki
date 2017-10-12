@@ -16,6 +16,14 @@ The below are the screen shots of web pages.
 
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/login%20details.PNG?raw=true)
 
+# REGISTRATION PAGE
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/web%20registration.PNG?raw=true)
+
+# REGISTRATION AFTER ENTERING DETAILS
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/webreg%20entd.PNG?raw=true)
+
 # INDEX PAGE
 
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/index.PNG?raw=true)
@@ -32,23 +40,23 @@ The below are the screenshots of android deployement.
 
 # ANDROID FIREBASE LOGIN
 
-![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/android%20login.PNG?raw=true)
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/fire%20login%20android.PNG?raw=true)
 
 # ANDROID REGISTRATION PAGE
 
-![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/android%20registration.PNG?raw=true)
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/registration%20android.PNG?raw=true)
+
+# ANDROID REGISTRATION DETAILS
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/registration%20android.PNG?raw=true)
 
 # ANDROID INDEX
 
-![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/text%20to%20speech,scanner%20barcode%20android.PNG?raw=true)
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/index%20android.PNG?raw=true)
 
 # ANDROID BARCODE SCANNER
 
-![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/barcode%20scanning%20android.PNG?raw=true)
-
-# ANDROID BARCODE SCAN RESULTS
-
-![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/barcode%20scan%20result%20android.PNG?raw=true)
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/bar%20code%20scanning.PNG?raw=true)
 
 # YSLOW
 
