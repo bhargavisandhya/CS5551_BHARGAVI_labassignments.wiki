@@ -6,11 +6,9 @@ I have used cordova plugin to scan barcode.
  
 The below are the screen shots of web pages.
 
-
 # WEB PAGE OF FIRE BASE LOGIN
 
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/home%20page.PNG?raw=true)
-
 
 # AFTER ENTERING THE DETAILS
 
@@ -48,7 +46,7 @@ The below are the screenshots of android deployement.
 
 # ANDROID REGISTRATION DETAILS
 
-![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/registration%20android.PNG?raw=true)
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/registration%20after%20entering%20details.PNG?raw=true)
 
 # ANDROID INDEX
 
