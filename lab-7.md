@@ -61,11 +61,8 @@ The below are the screenshots of android deployement.
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/text%20to%20speech%20(2).PNG?raw=true)
 
 # YSLOW
-
 yslow Grades web page based on one of three predefined ruleset or a user-defined ruleset and also yslow offers suggestions for improving the page's performance and summarizes the page's components.we can also obtain statistics about the page.
-
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/starting%20of%20yslow.PNG?raw=true)
-
 # YSLOW GRADE
 
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/ASSIGNMENT-7/Documentation/yslow%20analysing.PNG?raw=true)
