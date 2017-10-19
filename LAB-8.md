@@ -39,5 +39,5 @@
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LAB-8/Documentation/CLIENT%20SERVER.PNG?raw=true)
 
 # APP.JS CODE
-![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LAB-8/Documentation/Screenshot%20(252).png?raw=true)
 
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LAB-8/Documentation/APP.JSPNG.PNG?raw=true)
