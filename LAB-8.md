@@ -21,8 +21,7 @@
 
 # SAMPLE IMAGE
 
-![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LAB-8/Documentation/Screenshot%20(248).png?raw=true)
-
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LAB-8/Documentation/SAMPLE%20IMAGE.PNG?raw=true)
 # ENTERING THE URL
 
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LAB-8/Documentation/ENTERING%20URL%20OF%20REQUIRED%20THING.PNG?raw=true)
@@ -31,13 +30,13 @@
 
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LAB-8/Documentation/INFORMATION%20RESULT.PNG?raw=true)
 
-# CLIENT SIDE TESTING
-
-![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LAB-8/Documentation/Screenshot%20(250).png?raw=true)
-
 # SERVER SIDE TESTING
 
-![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LAB-8/Documentation/Screenshot%20(251).png?raw=true)
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LAB-8/Documentation/SERVER%20SIDE.PNG?raw=true)
+
+# CLIENT SERVER SIDE TESTING
+
+![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LAB-8/Documentation/CLIENT%20SERVER.PNG?raw=true)
 
 # APP.JS CODE
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LAB-8/Documentation/Screenshot%20(252).png?raw=true)
