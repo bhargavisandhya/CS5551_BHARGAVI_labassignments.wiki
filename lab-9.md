@@ -1,7 +1,7 @@
 # **given question**
 1.Create REST services for CRUD operation in MongoDB for any oneof the below mentioned usecases:i)Use YELP node js API to fetch the review/restaurant/business data from YELP.Yelp API forNode.js(https://github.com/olalonde/node-yelp)ii)Use Four Square Api for getting the venues of particular location.2.Use this REST services and create Web Application which should have following features:Page display the details according to selected use caseProvide options for update or delete data
 
-## fisrt of all we will creating mongodb account and creating the new database
+## fisrt of all we will  be creating mongodb account and create the new database
 # about mongodb
 
 MongoDB (from humongous) is a free and open-source cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with schemas. MongoDB is developed by MongoDB Inc., and is published under a combination of the GNU Affero General Public License and the Apache License.
