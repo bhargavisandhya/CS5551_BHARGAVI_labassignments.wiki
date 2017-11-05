@@ -61,6 +61,8 @@ Heroku is fully managed, giving developers the freedom to focus on their core pr
 
 **EXICUTION**
 
+HERE I HAVE DEPLOYED MY LAB ASSIGNMNET-8 WITH THE HEROKU.
+
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LabAssignment-10/Documentation/result%20heroku.JPG?raw=true)
 
 
