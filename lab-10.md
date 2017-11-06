@@ -45,13 +45,9 @@ Heroku is fully managed, giving developers the freedom to focus on their core pr
 
 # 2
 
-![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LabAssignment-10/Documentation/cmd2.JPG?raw=true)
-
-# 3
-
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LabAssignment-10/Documentation/cmd3.JPG?raw=true)
 
-# 4
+# 3
 
 ![](https://github.com/bhargavisandhya/CS5551_BHARGAVI_labassignments/blob/master/LabAssignment-10/Documentation/cmd4.JPG?raw=true)
 
